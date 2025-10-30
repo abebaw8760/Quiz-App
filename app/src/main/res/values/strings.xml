@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="quizapp">QuizApp</string>
+    <string name="Welcome">WelCome</string>
+    <string name="please_enter_your_name">please_eneter_your_name</string>
+    <string name="name_hint">name_hint</string>
+    <string name="start">Start</string>
+    <string name="Name">Name</string>
+    <string name="Please">Please Enter Your Name</string>
+    <string name="question">What Country does this flag belog to</string>
+    <string name="Argentina">Argentina</string>
+    <string name="questions">Which Country Does This Flag Belong To?</string>
+    <string name="SUBMIT">submit</string>
+    <string name="Result">Result</string>
+</resources>
